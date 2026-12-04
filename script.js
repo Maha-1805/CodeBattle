@@ -4,6 +4,7 @@ const languageInput = document.getElementById("language");
 const experienceInput = document.getElementById("experience");
 const submitButton = document.getElementById("submitButton");
 const submitLabel = submitButton.querySelector(".button-label");
+const loadingSpinner = submitButton.querySelector(".loading-spinner");
 const resetButton = document.getElementById("resetButton");
 const successPanel = document.getElementById("successPanel");
 const nameCount = document.getElementById("nameCount");
@@ -98,10 +99,7 @@ function clearForm() {
     submitLabel.textContent = "Register for CodeBattle";
     submitButton.removeAttribute("aria-label");
 
-    const loadingSpinner = submitButton.querySelector(".loading-spinner");
-    if (loadingSpinner) {
-        loadingSpinner.remove();
-    }
+    loadingSpinner.hidden = true;
 
     Object.keys(fields).forEach(function(fieldName) {
         touchedFields[fieldName] = false;
@@ -174,10 +172,7 @@ contestForm.addEventListener("submit", function(event) {
     submitLabel.textContent = "Preparing your entry...";
     submitButton.setAttribute("aria-label", "Submitting registration");
 
-    const spinner = document.createElement("span");
-    spinner.className = "loading-spinner";
-    spinner.setAttribute("aria-hidden", "true");
-    submitButton.appendChild(spinner);
+    loadingSpinner.hidden = false;
 
     // This brief client-side delay provides loading feedback; it does not contact a server.
     window.setTimeout(function() {

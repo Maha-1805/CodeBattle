@@ -3,72 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#090b18">
-    <meta name="description" content="Register for CodeBattle, a coding contest for curious minds.">
+    <meta name="theme-color" content="#101321">
+    <meta name="description" content="Register for the CodeBattle coding contest.">
     <title>CodeBattle | Contest Registration</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="ambient ambient-one" aria-hidden="true"></div>
-    <div class="ambient ambient-two" aria-hidden="true"></div>
-    <div class="ambient ambient-three" aria-hidden="true"></div>
-
     <header class="site-header">
         <a class="brand" href="#" aria-label="CodeBattle home">
             <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
-            <span>code<span class="brand-highlight">battle</span></span>
+            <span>CodeBattle</span>
         </a>
         <span class="event-label"><span class="status-dot"></span> Registration open</span>
     </header>
 
-    <main class="page-layout">
-        <section class="intro" aria-labelledby="page-title">
-            <p class="eyebrow"><span class="eyebrow-line"></span> THE NEXT CHALLENGE STARTS HERE</p>
-            <h1 id="page-title">Think in code.<br><span>Compete to create.</span></h1>
-            <p class="intro-copy">
-                Bring your ideas, pick your language, and see what you can build.
-                Your place at the starting line is one form away.
-            </p>
-
-            <div class="feature-list" aria-label="Contest highlights">
-                <div class="feature-item">
-                    <span class="feature-icon" aria-hidden="true">01</span>
-                    <div><strong>All skill levels</strong><span>Every coder has a place here</span></div>
-                </div>
-                <div class="feature-item">
-                    <span class="feature-icon" aria-hidden="true">02</span>
-                    <div><strong>Your language, your way</strong><span>Choose the tools you know best</span></div>
-                </div>
-            </div>
-            <p class="intro-footnote"><span aria-hidden="true">✦</span> Curiosity is your best starting point.</p>
-        </section>
-
-        <section class="registration-card" aria-labelledby="form-title">
-            <div class="card-topline">
-                <span class="card-kicker">CONTEST ENTRY</span>
-                <span class="step-indicator"><span></span> STEP 01 / 01</span>
-            </div>
-            <div class="card-heading">
-                <h2 id="form-title">Join the battle</h2>
-                <p>Tell us a little about yourself to get started.</p>
+    <main class="page-main">
+        <section class="registration-card" aria-labelledby="page-title">
+            <div class="page-heading">
+                <p class="eyebrow">CODING CONTEST</p>
+                <h1 id="page-title">Join CodeBattle</h1>
+                <p>Enter your details to register for the contest.</p>
             </div>
 
             <form id="contestForm" novalidate>
                 <div class="field-group">
                     <label for="name">Full name</label>
-                    <div class="input-wrap">
-                        <input
-                            type="text"
-                            id="name"
-                            name="name"
-                            placeholder="e.g. Alex Morgan"
-                            autocomplete="name"
-                            maxlength="60"
-                            aria-describedby="nameHint nameError"
-                            aria-invalid="false"
-                        >
-                    </div>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        maxlength="60"
+                        aria-describedby="nameHint nameError"
+                        aria-invalid="false"
+                    >
                     <div class="field-meta">
                         <span class="field-error" id="nameError" aria-live="polite"></span>
                         <span class="character-count" id="nameHint"><span id="nameCount">0</span> / 60</span>
@@ -77,67 +47,50 @@
 
                 <div class="field-group">
                     <label for="language">Programming language</label>
-                    <div class="input-wrap select-wrap">
-                        <select id="language" name="language" aria-describedby="languageError" aria-invalid="false">
-                            <option value="">Choose your language</option>
-                            <option value="C">C</option>
-                            <option value="C++">C++</option>
-                            <option value="Python">Python</option>
-                            <option value="Java">Java</option>
-                        </select>
-                        <span class="select-chevron" aria-hidden="true"></span>
-                    </div>
+                    <select id="language" name="language" aria-describedby="languageError" aria-invalid="false">
+                        <option value="">Choose a language</option>
+                        <option value="C">C</option>
+                        <option value="C++">C++</option>
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                    </select>
                     <span class="field-error" id="languageError" aria-live="polite"></span>
                 </div>
 
                 <div class="field-group">
                     <label for="experience">Experience level</label>
-                    <div class="input-wrap select-wrap">
-                        <select id="experience" name="experience" aria-describedby="experienceError" aria-invalid="false">
-                            <option value="">Choose your experience</option>
-                            <option value="Beginner">Beginner</option>
-                            <option value="Intermediate">Intermediate</option>
-                            <option value="Advanced">Advanced</option>
-                        </select>
-                        <span class="select-chevron" aria-hidden="true"></span>
-                    </div>
+                    <select id="experience" name="experience" aria-describedby="experienceError" aria-invalid="false">
+                        <option value="">Choose your experience level</option>
+                        <option value="Beginner">Beginner</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Advanced">Advanced</option>
+                    </select>
                     <span class="field-error" id="experienceError" aria-live="polite"></span>
                 </div>
 
-                <div class="form-actions">
-                    <button class="submit-button" id="submitButton" type="submit">
-                        <span class="button-label">Register for CodeBattle</span>
-                        <span class="button-arrow" aria-hidden="true">↗</span>
-                    </button>
-                    <button class="reset-button" id="resetButton" type="button">Clear form</button>
-                </div>
-                <p class="privacy-note"><span aria-hidden="true">◈</span> Your details stay on this page. No account needed.</p>
+                <button class="submit-button" id="submitButton" type="submit">
+                    <span class="button-label">Register</span>
+                    <span class="loading-spinner" aria-hidden="true" hidden></span>
+                </button>
+                <button class="reset-button" id="resetButton" type="button">Clear form</button>
             </form>
 
             <section class="success-panel" id="successPanel" aria-live="polite" aria-labelledby="successTitle" hidden>
-                <div class="success-icon" aria-hidden="true">
-                    <svg viewBox="0 0 48 48" focusable="false">
-                        <circle cx="24" cy="24" r="22"></circle>
-                        <path d="m14 24 7 7 14-15"></path>
-                    </svg>
-                </div>
-                <p class="success-kicker">ENTRY CONFIRMED</p>
-                <h2 id="successTitle">You're in the battle!</h2>
-                <p class="success-copy">Your registration details are ready. Good luck, and enjoy the challenge.</p>
+                <div class="success-icon" aria-hidden="true">✓</div>
+                <p class="eyebrow">REGISTRATION COMPLETE</p>
+                <h2 id="successTitle">You're registered!</h2>
+                <p class="success-copy">Here are the details you entered:</p>
                 <dl class="submission-summary">
-                    <div><dt>Contestant</dt><dd id="submittedName"></dd></div>
+                    <div><dt>Name</dt><dd id="submittedName"></dd></div>
                     <div><dt>Language</dt><dd id="submittedLanguage"></dd></div>
                     <div><dt>Experience</dt><dd id="submittedExperience"></dd></div>
                 </dl>
                 <button class="reset-button register-again" id="registerAgainButton" type="button">Register another contestant</button>
-                <p class="client-side-note">This confirmation is shown in your browser and is not saved to a database.</p>
+                <p class="client-side-note">This demo does not save data to a database.</p>
             </section>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <span>CODEBATTLE <span class="footer-divider">/</span> BUILT FOR THE CURIOUS</span>
-        <span class="footer-year">READY. SET. CREATE.</span>
-    </footer>
+    <footer class="site-footer">CodeBattle <span aria-hidden="true">·</span> Coding contest registration</footer>
 </body>
 </html>
