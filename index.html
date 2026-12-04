@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CodeBattle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>⚡ CodeBattle</h1>
+        <p>Join the Coding Contest!</p>
+
+        <form id="contestForm">
+
+            <label>Student Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+            <span id="nameError"></span>
+
+            <label>Programming Language</label>
+            <select id="language">
+                <option value="">Choose Language</option>
+                <option>C</option>
+                <option>C++</option>
+                <option>Python</option>
+                <option>Java</option>
+            </select>
+            <span id="languageError"></span>
+
+            <label>Experience Level</label>
+            <select id="experience">
+                <option value="">Choose Experience</option>
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+            </select>
+            <span id="experienceError"></span>
+
+            <button type="submit">Register Now</button>
+
+        </form>
+
+        <h3 id="result"></h3>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
